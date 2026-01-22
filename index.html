@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHNOVISION 2026 | BMIIT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="glass-nav">
+        <div class="logo">BMIIT</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#highlights">Tracks</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#register" class="cta-button nav-cta">Register Now</a>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">Innovate. Create. Dominate.</p>
+            <h1 class="hero-text">TECH<br>OTSAV<br><span class="outlined">2026</span></h1>
+            <div class="hero-meta">
+                <span class="date">📅 March 15-16, 2026</span>
+                <span class="location">📍 BMIIT Vendor Campus</span>
+            </div>
+            <a href="#register" class="cta-button hero-cta">Enter The Arena</a>
+        </div>
+        <div class="hero-background"></div>
+    </header>
+
+    <main>
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title" data-scroll>About The <span class="highlight">Event</span></h2>
+                <div class="about-grid">
+                    <div class="about-text" data-scroll>
+                        <p class="lead">Design. Develop. Disrupt.</p>
+                        <p>Technovision 2026 is the premier technical symposium organized by BMIIT. It's not just an event; it's a convergence of the brightest minds in technology. Over 24 hours, experience cutting-edge hackathons, intense coding battles, and visionary workshops.</p>
+                    </div>
+                    <div class="about-stats" data-scroll>
+                        <div class="stat-card">
+                            <span class="number">24</span>
+                            <span class="label">Hours</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="number">50+</span>
+                            <span class="label">Colleges</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="number">10L</span>
+                            <span class="label">Prize Pool</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="highlights" class="section highlights-section">
+            <div class="container">
+                <h2 class="section-title" data-scroll>Event <span class="highlight">Tracks</span></h2>
+                <div class="tracks-grid">
+                    <div class="track-card glass-card" data-tilt>
+                        <div class="card-icon">🤖</div>
+                        <h3>AI & Robotics</h3>
+                        <p>Push the boundaries of machine intelligence and automation.</p>
+                    </div>
+                    <div class="track-card glass-card" data-tilt>
+                        <div class="card-icon">🌐</div>
+                        <h3>Web3 & Crypto</h3>
+                        <p>Decentralize the future with blockchain and smart contracts.</p>
+                    </div>
+                    <div class="track-card glass-card" data-tilt>
+                        <div class="card-icon">🛡️</div>
+                        <h3>Cyber Security</h3>
+                        <p>Defend the digital realm in our CTF challenges.</p>
+                    </div>
+                    <div class="track-card glass-card" data-tilt>
+                        <div class="card-icon">🎨</div>
+                        <h3>Creative Design</h3>
+                        <p>UI/UX battles that redefine digital aesthetics.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule" class="section schedule-section">
+            <div class="container">
+                <h2 class="section-title" data-scroll>The <span class="highlight">Timeline</span></h2>
+                <div class="schedule-container glass-panel" data-scroll>
+                    <div class="schedule-row header">
+                        <div class="time">Time</div>
+                        <div class="event">Activity</div>
+                        <div class="venue">Venue</div>
+                    </div>
+                    <div class="schedule-row">
+                        <div class="time">09:00 AM</div>
+                        <div class="event">Inauguration & Keynote</div>
+                        <div class="venue">Main Auditorium</div>
+                    </div>
+                    <div class="schedule-row">
+                        <div class="time">10:30 AM</div>
+                        <div class="event">Hackathon Begins</div>
+                        <div class="venue">Lab Complex</div>
+                    </div>
+                    <div class="schedule-row">
+                        <div class="time">01:00 PM</div>
+                        <div class="event">Lunch Break</div>
+                        <div class="venue">Cafeteria</div>
+                    </div>
+                    <div class="schedule-row">
+                        <div class="time">02:00 PM</div>
+                        <div class="event">Tech Talk: Future of AI</div>
+                        <div class="venue">Seminar Hall A</div>
+                    </div>
+                    <div class="schedule-row">
+                        <div class="time">05:00 PM</div>
+                        <div class="event">Gaming Tournament</div>
+                        <div class="venue">Student Lounge</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="register" class="section register-section">
+            <div class="container">
+                <div class="register-wrapper glass-panel">
+                    <div class="form-header">
+                        <h2>Secure Your Spot</h2>
+                        <p>Join the revolution. Register below.</p>
+                    </div>
+                    <form id="registrationForm" class="registration-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            <span class="error-msg">Please enter your valid name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            <span class="error-msg">Please enter a valid email</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="college">College/Institution</label>
+                            <input type="text" id="college" name="college" placeholder="BMIIT" required>
+                            <span class="error-msg">College name is required</span>
+                        </div>
+                        <button type="submit" class="submit-btn">Confirm Registration</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>BMIIT</h2>
+                <p>Bardoli Pradesh Kelavani Mandal</p>
+            </div>
+            <div class="footer-links">
+                <h3>Contact</h3>
+                <p>📧 events@bmiit.ac.in</p>
+                <p>📞 +91 98765 43210</p>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-icon">Instagram</a>
+                <a href="#" class="social-icon">LinkedIn</a>
+                <a href="#" class="social-icon">Twitter</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Technovision. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
